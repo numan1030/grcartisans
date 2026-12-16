@@ -4,9 +4,9 @@ import { pageMeta } from "@/lib/metadata";
 import { faqs, heroAlt } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "GFRC FAQ for the Bicholim, Goa Studio | Casting Stone Studio",
+  title: "GFRC FAQ for the Bicholim, Goa Studio | Grc Artisans",
   description:
-    "Answers from Casting Stone Studio in Bicholim, Goa: GFRC services, the five-step process, the studio address, and +91 91453 12981.",
+    "Answers from Grc Artisans in Bicholim, Goa: GFRC services, the five-step process, the studio address, and +91 91453 12981.",
   path: "/faq",
   image: "/hero.jpg",
   alt: heroAlt,

@@ -6,7 +6,7 @@ import { pageMeta } from "@/lib/metadata";
 import { menuServices } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "GFRC Services in Bicholim, Goa | Casting Stone Studio",
+  title: "GFRC Services in Bicholim, Goa | Grc Artisans",
   description:
     "GFRC services from Bicholim, Goa: cladding, cornice and moulding, jali screens, columns, AC and duct covers, and custom elements.",
   path: "/services",

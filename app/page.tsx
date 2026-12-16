@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/metadata";
 import { heroAlt, projects } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "GFRC Studio in Bicholim, Goa | Casting Stone Studio",
+  title: "GFRC Studio in Bicholim, Goa | Grc Artisans",
   description:
     "Glass fibre reinforced concrete design, casting, and installation in Bicholim, Goa. Cladding, cornices, screens, columns, and custom elements.",
   path: "/",

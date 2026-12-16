@@ -1,7 +1,7 @@
 export const siteUrl = "https://casting-stone.vercel.app";
 
 export const studio = {
-  name: "Casting Stone Studio",
+  name: "Grc Artisans",
   phoneDisplay: "+91 91453 12981",
   phoneTel: "+919145312981",
   whatsapp: "https://wa.me/919145312981",
@@ -31,9 +31,9 @@ export const services: Service[] = [
     body: "Elegant, lightweight exterior mouldings that add monumental character to rooflines and facades without structural strain.",
     image: "/cornice.jpg",
     alt: "White GRC cornice and moulding profiles",
-    title: "GRC Cornice and Moulding in Bicholim, Goa | Casting Stone Studio",
+    title: "GRC Cornice and Moulding in Bicholim, Goa | Grc Artisans",
     description:
-      "GRC cornice and moulding from Bicholim, Goa. Lightweight exterior mouldings for rooflines and facades, designed and installed by Casting Stone Studio.",
+      "GRC cornice and moulding from Bicholim, Goa. Lightweight exterior mouldings for rooflines and facades, designed and installed by Grc Artisans.",
   },
   {
     slug: "screens",
@@ -41,9 +41,9 @@ export const services: Service[] = [
     body: "Intricate, custom-patterned geometric and organic jali screens providing privacy, shade, and stunning shadow play.",
     image: "/screen.jpg",
     alt: "Geometric GRC jali screens",
-    title: "GRC Screens and Jali in Bicholim, Goa | Casting Stone Studio",
+    title: "GRC Screens and Jali in Bicholim, Goa | Grc Artisans",
     description:
-      "GRC screens and jali panels from Bicholim, Goa. Custom geometric and organic patterns for privacy and shade, cast by Casting Stone Studio.",
+      "GRC screens and jali panels from Bicholim, Goa. Custom geometric and organic patterns for privacy and shade, cast by Grc Artisans.",
   },
   {
     slug: "cladding",
@@ -51,9 +51,9 @@ export const services: Service[] = [
     body: "Large-format, durable architectural panels offering seamless finishes, weather resistance, and supreme thermal performance.",
     image: "/project2.jpg.jpeg",
     alt: "Panelled concrete facade of a multi-storey building",
-    title: "GRC Cladding in Bicholim, Goa | Casting Stone Studio",
+    title: "GRC Cladding in Bicholim, Goa | Grc Artisans",
     description:
-      "GRC cladding from Bicholim, Goa. Large-format architectural panels with a seamless, weather-resistant finish, cast by Casting Stone Studio.",
+      "GRC cladding from Bicholim, Goa. Large-format architectural panels with a seamless, weather-resistant finish, cast by Grc Artisans.",
   },
   {
     slug: "columns",
@@ -61,9 +61,9 @@ export const services: Service[] = [
     body: "Classical and contemporary column enclosures crafted to exact proportions, elevating entryway and portico aesthetics.",
     image: "/column.jpg",
     alt: "Classical and plain GRC columns, capitals and bases",
-    title: "GRC Columns, Capitals and Bases in Bicholim, Goa | Casting Stone Studio",
+    title: "GRC Columns, Capitals and Bases in Bicholim, Goa | Grc Artisans",
     description:
-      "GRC columns, capitals, and bases from Bicholim, Goa. Classical and contemporary column enclosures, made by Casting Stone Studio.",
+      "GRC columns, capitals, and bases from Bicholim, Goa. Classical and contemporary column enclosures, made by Grc Artisans.",
   },
   {
     slug: "custom",
@@ -71,9 +71,9 @@ export const services: Service[] = [
     body: "Bespoke planters, seating, domes, and sculptural elements brought to life from your architect's unique vision.",
     image: "/project1.jpg.jpeg",
     alt: "Villa facade with columns, cornices and jali panels",
-    title: "Custom GRC Elements in Bicholim, Goa | Casting Stone Studio",
+    title: "Custom GRC Elements in Bicholim, Goa | Grc Artisans",
     description:
-      "Custom GRC elements from Bicholim, Goa. Planters, seating, domes, and sculptural pieces cast from the architect's design by Casting Stone Studio.",
+      "Custom GRC elements from Bicholim, Goa. Planters, seating, domes, and sculptural pieces cast from the architect's design by Grc Artisans.",
   },
   {
     slug: "covers",
@@ -81,9 +81,9 @@ export const services: Service[] = [
     body: "Discreet, breathable architectural enclosures designed to conceal utilities while seamlessly blending into the exterior facade.",
     image: null,
     alt: heroAlt,
-    title: "GRC AC and Duct Covers in Bicholim, Goa | Casting Stone Studio",
+    title: "GRC AC and Duct Covers in Bicholim, Goa | Grc Artisans",
     description:
-      "GRC AC and duct covers from Bicholim, Goa. Breathable enclosures that conceal utilities on the facade, made by Casting Stone Studio.",
+      "GRC AC and duct covers from Bicholim, Goa. Breathable enclosures that conceal utilities on the facade, made by Grc Artisans.",
   },
 ];
 
@@ -148,7 +148,7 @@ export const searchPages: [string, string, string][] = [
 
 export const faqs: { q: string; a: string }[] = [
   {
-    q: "What does Casting Stone Studio offer?",
+    q: "What does Grc Artisans offer?",
     a: "Premium full-service Glass Fibre Reinforced Concrete (GFRC) design, casting, and installation for luxury residential and commercial projects across Goa and India.",
   },
   {
@@ -193,7 +193,7 @@ export const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Where has this work been done?",
-    a: "With a foundation of over a decade of specialized GFRC experience and more than 100 successfully completed prestige projects in Qatar, Casting Stone Studio brings international standards of architectural detailing to Goa, India.",
+    a: "With a foundation of over a decade of specialized GFRC experience and more than 100 successfully completed prestige projects in Qatar, Grc Artisans brings international standards of architectural detailing to Goa, India.",
   },
 ];
 
@@ -203,7 +203,7 @@ export const jsonLd = {
   "@id": `${siteUrl}/#studio`,
   name: studio.name,
   url: `${siteUrl}/`,
-  image: `${siteUrl}/hero.jpg`,
+  image: `${siteUrl}/grc-artisans-logo.png`,
   telephone: studio.phoneTel,
   address: {
     "@type": "PostalAddress",

@@ -10,9 +10,10 @@ const face = Source_Sans_3({ weight: ["400", "600", "700"], subsets: ["latin"], 
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://casting-stone.vercel.app"),
-  title: "GFRC Studio in Bicholim, Goa | Casting Stone Studio",
+  title: "GFRC Studio in Bicholim, Goa | Grc Artisans",
   description:
     "Glass fibre reinforced concrete design, casting, and installation in Bicholim, Goa. Cladding, cornices, screens, columns, and custom elements.",
+  icons: { icon: "/grc-artisans-logo.png", apple: "/grc-artisans-logo.png" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -24,6 +25,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Chrome />
         {children}
         <footer className="site-footer">
+          <span className="brand-mark footer-mark">
+            <img src="/grc-artisans-logo.png" alt="" />
+          </span>
           <p>&copy; 2026 {studio.name}. All rights reserved. Crafted in Goa.</p>
         </footer>
       </body>

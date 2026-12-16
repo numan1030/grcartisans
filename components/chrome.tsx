@@ -68,8 +68,10 @@ export function Chrome() {
       <header className={stuck ? "bar stuck" : "bar"} id="bar">
         <div className="bar-row">
           <Link className="wordmark" href="/">
-            <span className="wordmark-name">Casting Stone</span>
-            <span className="wordmark-sub">Studio</span>
+            <span className="brand-mark">
+              <img src="/grc-artisans-logo.png" alt="" />
+            </span>
+            <span className="wordmark-name">Grc Artisans</span>
           </Link>
           <nav className="links" aria-label="Primary">
             <ul>

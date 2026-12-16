@@ -5,9 +5,9 @@ import { pageMeta } from "@/lib/metadata";
 import { projects } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "GFRC Projects from Bicholim, Goa | Casting Stone Studio",
+  title: "GFRC Projects from Bicholim, Goa | Grc Artisans",
   description:
-    "GFRC projects by Casting Stone Studio in Bicholim, Goa: a residential villa, a boutique resort in North Goa, and a heritage restoration in Doha.",
+    "GFRC projects by Grc Artisans in Bicholim, Goa: a residential villa, a boutique resort in North Goa, and a heritage restoration in Doha.",
   path: "/portfolio",
   image: "/project4.jpg.jpeg",
   alt: "Residential Villa",

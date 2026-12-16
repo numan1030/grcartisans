@@ -4,9 +4,9 @@ import { pageMeta } from "@/lib/metadata";
 import { heroAlt, studio } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta({
-  title: "About the GFRC Studio in Bicholim, Goa | Casting Stone Studio",
+  title: "About the GFRC Studio in Bicholim, Goa | Grc Artisans",
   description:
-    "Casting Stone Studio is a GFRC design and installation studio in Bicholim, Goa, bringing detailing from Qatar to cornices, columns, and cladding in India.",
+    "Grc Artisans is a GFRC design and installation studio in Bicholim, Goa, bringing detailing from Qatar to cornices, columns, and cladding in India.",
   path: "/about",
   image: "/hero.jpg",
   alt: heroAlt,
@@ -41,7 +41,7 @@ export default function AboutPage() {
       <div className="wrap stack">
         <h2>Craftsmanship Built on a Decade of Expertise</h2>
         <p className="mastery">10+ Years of Mastery</p>
-        <p>With a foundation of over a decade of specialized GFRC experience and more than 100 successfully completed prestige projects in Qatar, Casting Stone Studio brings international standards of architectural detailing to Goa, India. We approach every cornice, column, and cladding panel not merely as contractors, but as dedicated artisans partnering with visionary architects and discerning homeowners.</p>
+        <p>With a foundation of over a decade of specialized GFRC experience and more than 100 successfully completed prestige projects in Qatar, Grc Artisans brings international standards of architectural detailing to Goa, India. We approach every cornice, column, and cladding panel not merely as contractors, but as dedicated artisans partnering with visionary architects and discerning homeowners.</p>
         <ul className="facts">
           <li><strong>10+</strong> Years Experience</li>
           <li><strong>100+</strong> Projects</li>
@@ -58,7 +58,7 @@ export default function AboutPage() {
         <p className="page-links">{studio.addressLine} · <a href={`tel:${studio.phoneTel}`}>{studio.phoneDisplay}</a></p>
       </div>
       <div className="wrap stack">
-        <h2>Why Choose Casting Stone</h2>
+        <h2>Why Choose Grc Artisans</h2>
         <div className="quad">
           {reasons.map(([title, body]) => (
             <article key={title}>
