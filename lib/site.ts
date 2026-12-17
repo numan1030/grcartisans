@@ -96,6 +96,13 @@ const bySlug = (slug: string) => {
 export const menuServices = ["cornice", "cladding", "screens", "columns", "covers", "custom"].map(bySlug);
 export const tileServices = ["cornice", "screens", "cladding", "columns", "custom"].map(bySlug);
 
+export const tileHover: Record<string, { rest: string; hover: string }> = {
+  cornice: { rest: "/cornice-line.jpg", hover: "/cornice-photo.jpg" },
+  screens: { rest: "/screen-line.jpg", hover: "/screen-photo.jpg" },
+  cladding: { rest: "/cladding-line.jpg", hover: "/cladding-photo.jpg" },
+  columns: { rest: "/column-line.jpg", hover: "/column-photo.jpg" },
+};
+
 export const slides = [
   { src: "/hero.jpg", alt: heroAlt },
   { src: "/cornice.jpg", alt: "White GRC cornice and moulding profiles" },

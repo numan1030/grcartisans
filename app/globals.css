@@ -389,23 +389,37 @@ body:not(.home) .bar.stuck { background: rgba(0, 0, 0, 0.93); }
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 2rem;
     margin: 0;
+    align-items: start;
 }
 .tile {
     position: relative;
     display: block;
-    height: 300px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
     border-radius: 15px;
     overflow: hidden;
     color: #fff;
     transition: transform 0.3s ease-out;
 }
 .tile img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
 }
+.tile-photo {
+    opacity: 0;
+    transition: opacity 500ms ease;
+}
+.tile:hover .tile-photo,
+.tile:focus-visible .tile-photo {
+    opacity: 1;
+}
 .tile span {
+    z-index: 1;
     position: absolute;
     top: 170px;
     left: 50%;
@@ -752,6 +766,6 @@ textarea { min-height: 140px; resize: vertical; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .stage-slides img, .tile, .drawer, .sub { transition: none; }
+    .stage-slides img, .tile, .tile-photo, .drawer, .sub { transition: none; }
     .tile:hover { transform: none; }
 }
