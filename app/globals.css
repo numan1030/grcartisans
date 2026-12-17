@@ -389,11 +389,14 @@ body:not(.home) .bar.stuck { background: rgba(0, 0, 0, 0.93); }
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 2rem;
     margin: 0;
+    align-items: start;
 }
 .tile {
     position: relative;
     display: block;
-    height: 300px;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
     border-radius: 15px;
     overflow: hidden;
     color: #fff;
